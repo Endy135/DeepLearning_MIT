@@ -1,0 +1,9 @@
+tensorflow
+torch
+torchvision
+torchaudio
+numpy
+pandas
+matplotlib
+scikit-learn
+jupyter
